@@ -1,9 +1,9 @@
 # mochi-site
 
-Privacy Policy, Terms of Use and Support for the iOS app **Mochi: Japan Travel Phrases**, served by GitHub Pages.
+Privacy Policy, Terms of Use and Support for the iOS app **Mochi: Japan Travel Phrases**, served by GitHub Pages on the custom domain `mochijapan.app` (DNS at Cloudflare, "DNS only"; `www` redirects to the apex).
 
-- https://dusaannm.github.io/mochi-site/privacy/
-- https://dusaannm.github.io/mochi-site/terms/
-- https://dusaannm.github.io/mochi-site/support/
+- https://mochijapan.app/privacy/
+- https://mochijapan.app/terms/
+- https://mochijapan.app/support/
 
-Plain HTML and one stylesheet; no build step. Replace `SUPPORT_EMAIL` in every page with the support address.
+Plain HTML and one stylesheet; no build step. Contact: support@mochijapan.app.
