@@ -3,24 +3,303 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mochi: Japan Travel Phrases</title>
-<link rel="stylesheet" href="style.css">
+<title>Mochi: Japan Travel Phrases · Speak Japanese like a local</title>
+<meta name="description" content="Going to Japan? Mochi plans the everyday Japanese phrases you'll actually use around your trip date, with a natural voice, speaking practice and 10 minutes a day. iPhone app, coming soon.">
+<link rel="canonical" href="https://mochijapan.app/">
+<meta name="theme-color" content="#FAF6F0">
+<meta name="color-scheme" content="light">
+
+<!-- Launch day: the Smart App Banner (replace the id with the App Store id, then uncomment).
+<meta name="apple-itunes-app" content="app-id=0000000000">
+-->
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mochi">
+<meta property="og:url" content="https://mochijapan.app/">
+<meta property="og:title" content="Mochi: Speak Japanese like a local">
+<meta property="og:description" content="The everyday Japanese phrases you'll actually use, planned around your trip date. 10 minutes a day.">
+<meta property="og:image" content="https://mochijapan.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mochi, the pink mochi mascot, next to the app's Journey screen: 47 days to Japan.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mochi: Speak Japanese like a local">
+<meta name="twitter:description" content="The everyday Japanese phrases you'll actually use, planned around your trip date. 10 minutes a day.">
+<meta name="twitter:image" content="https://mochijapan.app/assets/og.png">
+<meta name="twitter:image:alt" content="Mochi, the pink mochi mascot, next to the app's Journey screen: 47 days to Japan.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/mplus-rounded-1c-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<main>
-<header>
-  <a class="wordmark" href="./" aria-label="Mochi home">mochi<span class="dot" aria-hidden="true"></span><span class="kana" lang="ja">もち</span></a>
-  <nav><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="./"><img src="assets/img/mochi-lockup.svg" alt="Mochi" width="132" height="28"></a>
+    <nav aria-label="Main">
+      <a class="wide-only" href="#how">How it works</a>
+      <a class="wide-only" href="#features">Features</a>
+      <a class="wide-only" href="#faq">FAQ</a>
+      <a href="#press">For creators</a>
+    </nav>
+  </div>
 </header>
-<h1>Speak Japanese like a local</h1>
-<p>Mochi is an iPhone app for people going to Japan. Tell it when you're leaving, and it plans the everyday phrases you'll actually use (ordering food, catching trains, small talk) with short daily practice until your trip.</p>
-<div class="card">
-  <p><strong>No account, no ads, no tracking.</strong> Your progress stays on your iPhone and in your own iCloud. Speech recognition runs on your device.</p>
-</div>
-<p><a class="button" href="support/">Help &amp; support</a></p>
-<footer>
-  <p>Mochi: Japan Travel Phrases · <a href="support/">Support</a> · <a href="privacy/">Privacy Policy</a> · <a href="terms/">Terms of Use</a></p>
-</footer>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <img class="hero-mascot" src="assets/img/mascot-happy.svg" alt="" width="88" height="88">
+        <h1>Speak Japanese like a local</h1>
+        <p class="lead">Mochi is an iPhone app for people going to Japan. Tell it when you're leaving, and it plans the everyday phrases you'll actually use (ordering food, catching trains, small talk) with short daily practice until your trip.</p>
+        <p class="soon"><span class="soon-dot" aria-hidden="true"></span>Coming soon on the App Store</p>
+        <!-- Launch day: replace the label above with Apple's official badge (download it from
+             https://developer.apple.com/app-store/marketing/guidelines/ and keep its artwork unchanged):
+        <a class="store-badge" href="https://apps.apple.com/app/id0000000000">
+          <img src="assets/img/download-on-the-app-store.svg" alt="Download on the App Store" width="156" height="52">
+        </a>
+        -->
+        <p class="hero-note">For iPhone · Free to start</p>
+      </div>
+      <div class="hero-phones">
+        <figure class="phone phone-back">
+          <img src="assets/shots/mochi-asks.jpg" alt="Mochi asks: a question at the airport with four Japanese replies to choose from." width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <figure class="phone phone-front">
+          <img src="assets/shots/journey.jpg" alt="The Journey screen: 47 days to Japan, a 12-day streak and today's levels on a winding path." width="600" height="1303" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="Mochi at a glance">
+    <ul class="wrap stats-row">
+      <li><strong>1,000+</strong> real phrases</li>
+      <li>Natural voice</li>
+      <li>10 min a day</li>
+      <li>Works offline</li>
+    </ul>
+  </section>
+
+  <!-- Hear it: plays the app's own recordings, only when tapped -->
+  <section id="hear" class="section hear" aria-labelledby="hear-title">
+    <div class="wrap">
+      <p class="eyebrow">Hear it</p>
+      <h2 id="hear-title">Tap a phrase to hear Mochi's voice</h2>
+      <ul class="chips">
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="assets/audio/sumimasen.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">Play: </span>
+            <span class="chip-ja" lang="ja">すみません。</span>
+            <span class="chip-romaji">Sumimasen.</span>
+            <span class="chip-en">Excuse me. / I'm sorry.</span>
+          </button>
+        </li>
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="assets/audio/arigato-gozaimasu.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">Play: </span>
+            <span class="chip-ja" lang="ja">ありがとうございます。</span>
+            <span class="chip-romaji">Arigatō gozaimasu.</span>
+            <span class="chip-en">Thank you.</span>
+          </button>
+        </li>
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="assets/audio/futari-desu.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">Play: </span>
+            <span class="chip-ja" lang="ja">二人です。</span>
+            <span class="chip-romaji">Futari desu.</span>
+            <span class="chip-en">Two people, please.</span>
+          </button>
+        </li>
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="assets/audio/ikura-desu-ka.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">Play: </span>
+            <span class="chip-ja" lang="ja">いくらですか？</span>
+            <span class="chip-romaji">Ikura desu ka?</span>
+            <span class="chip-en">How much is this?</span>
+          </button>
+        </li>
+      </ul>
+      <p class="hear-note">The same recordings you'll practise with in the app, at normal speed. The app also has a slow version of each one.</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">A plan that ends on the day you fly</h2>
+      <ol class="steps">
+        <li>
+          <img src="assets/img/mascot-ready.svg" alt="" width="72" height="72" loading="lazy">
+          <span class="step-number" aria-hidden="true">1</span>
+          <h3>Set your trip date</h3>
+          <p>Tell Mochi when you fly and what matters to you: food, trains, shopping, meeting locals.</p>
+        </li>
+        <li>
+          <img src="assets/img/mascot-thinking.svg" alt="" width="72" height="72" loading="lazy">
+          <span class="step-number" aria-hidden="true">2</span>
+          <h3>Get your plan</h3>
+          <p>Mochi works out how many phrases fit before you go and lays them out as a daily path.</p>
+        </li>
+        <li>
+          <img src="assets/img/mascot-celebrating.svg" alt="" width="72" height="72" loading="lazy">
+          <span class="step-number" aria-hidden="true">3</span>
+          <h3>10 minutes a day</h3>
+          <p>Short levels with spaced review, so the phrases are still there when you land.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section features" aria-labelledby="features-title">
+    <div class="wrap">
+      <p class="eyebrow">Features</p>
+      <h2 id="features-title">Practice that talks back</h2>
+
+      <article class="feature">
+        <figure class="screen-card">
+          <img src="assets/shots/voice-card.jpg" alt="A new phrase in Mochi: ありがとうございます with Arigatō gozaimasu under each word, play and slow buttons, and Thank you." width="900" height="682" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>A natural Japanese voice</h3>
+          <p>Every phrase in every pack is recorded with a natural voice, plus a slow version. Romaji sits under each word, so you can say it right away without reading kana.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="phone">
+          <img src="assets/shots/speaking.jpg" alt="Repeat after Mochi: what you said glows pink, the mic shows a check and the panel says Mochi understood you!" width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>Speak it out loud</h3>
+          <p class="quote">“Mochi understood you!”</p>
+          <p>Repeat after Mochi, read it aloud, say it from memory. Speech recognition runs on your iPhone: Mochi checks the words, not your accent, and you always get a second try.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="phone">
+          <img src="assets/shots/mochi-asks.jpg" alt="Mochi asks: a local's question with a situation card and four replies." width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>Mochi asks</h3>
+          <p>Real conversations go both ways. A local asks how many people, how much it is or what time, and you pick or say the reply, with a little scene to set the moment.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="phone">
+          <img src="assets/shots/game.jpg" alt="Hanabi Rush mid-game: a firework bursts as the right answer, Yes., glows pink, and the fuse gains three seconds." width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>Play what you learn</h3>
+          <p>Slice the right phrase in Katana Slice, beat the fuse in Hanabi Rush, and train your ear for prices and times in Price Check. Games only use phrases you've learned.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="section" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="trust">
+        <img src="assets/img/mascot-sleepy.svg" alt="" width="96" height="96" loading="lazy">
+        <div>
+          <h2 id="trust-title" class="trust-title">No account, no ads, no tracking.</h2>
+          <p>Your progress stays on your iPhone and in your own iCloud. Speech recognition runs on your device. This website has no cookies and no analytics either.</p>
+          <p><a href="privacy/">Read the privacy policy</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creators & press -->
+  <section id="press" class="section" aria-labelledby="press-title">
+    <div class="wrap press">
+      <p class="eyebrow">For creators &amp; press</p>
+      <h2 id="press-title">Making content about Japan or travel? Let's work together.</h2>
+      <p>YouTube, TikTok, blogs, newsletters or articles: I'd love to hear what you're planning. The press kit has the app icon, wordmark, mascot, screenshots and descriptions, free to use when you write about Mochi.</p>
+      <div class="actions">
+        <a class="button" href="mailto:dusan@mochijapan.app?subject=Mochi%20collaboration">Email dusan@mochijapan.app</a>
+        <a class="button button-secondary" href="press/mochi-press-kit.zip" download>Download press kit <span class="size">(ZIP, 4.2 MB)</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">Questions</h2>
+      <details>
+        <summary>Trip Pass or subscription?</summary>
+        <p>The first section (Basics) and 10 of your own phrases are free. Mochi Pro unlocks every level and pack, three ways:</p>
+        <ul>
+          <li><strong>Trip Pass</strong>: one payment that covers the time until your trip plus two weeks in Japan. It never renews.</li>
+          <li><strong>Yearly</strong> (with a free trial) or <strong>Monthly</strong>: for learning without a fixed date. Cancel any time in your Apple Account settings.</li>
+          <li><strong>Lifetime</strong>: pay once, keep it.</li>
+        </ul>
+        <p>Phrases you've already learned stay free to review, even after Pro ends.</p>
+      </details>
+      <details>
+        <summary>Does it work offline?</summary>
+        <p>Yes. Phrase packs, recordings, exercises and games are on your iPhone, so Mochi works on the plane and on the subway. Speech recognition runs on the device once Apple's Japanese speech model is downloaded (Mochi asks once). Your progress syncs through iCloud when you're back online.</p>
+      </details>
+      <details>
+        <summary>What happens to my data?</summary>
+        <p>There's no account and nothing is sent to us. Progress is stored on your iPhone and in your private iCloud, which only you can see. No analytics, no ads, no tracking. Details in the <a href="privacy/">privacy policy</a>.</p>
+      </details>
+    </div>
+  </section>
+
 </main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <img src="assets/img/mochi-lockup.svg" alt="Mochi" width="104" height="22" loading="lazy">
+    <nav aria-label="Footer">
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy Policy</a>
+      <a href="terms/">Terms of Use</a>
+      <a href="mailto:support@mochijapan.app">support@mochijapan.app</a>
+    </nav>
+  </div>
+</footer>
+<script>
+/* Hear it: one recording at a time, only on tap. No cookies, no tracking. */
+(function () {
+  var audio = null, playing = null;
+  function stop() {
+    if (audio) { audio.pause(); audio = null; }
+    if (playing) { playing.classList.remove("is-playing"); playing.setAttribute("aria-pressed", "false"); playing = null; }
+  }
+  document.querySelectorAll(".chip[data-audio]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var again = playing === button;
+      stop();
+      if (again) return;
+      audio = new Audio(button.getAttribute("data-audio"));
+      playing = button;
+      button.classList.add("is-playing");
+      button.setAttribute("aria-pressed", "true");
+      audio.addEventListener("ended", stop);
+      audio.play().catch(stop);
+    });
+  });
+})();
+</script>
 </body>
 </html>

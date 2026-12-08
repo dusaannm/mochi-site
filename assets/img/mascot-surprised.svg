@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Mochi, surprised</title>
+  <g id="shadow"><ellipse cx="100" cy="165" rx="60" ry="6" fill="#EEE6DC"/></g>
+  <g id="mochi">
+    <path id="body" d="M 43 159.94 C 31.6 159.94 27.8 149.34 28.75 134.5 C 31.6 79.38 62 39.1 100 39.1 C 138 39.1 168.4 79.38 171.25 134.5 C 172.2 149.34 168.4 159.94 157 159.94 C 119 162.06 81 162.06 43 159.94 Z" fill="#F2B8C6"/>
+    <g id="cheeks"><ellipse id="cheek-left" cx="66.75" cy="131.32" rx="9.5" ry="5.83" fill="#F9D8E0"/><ellipse id="cheek-right" cx="133.25" cy="131.32" rx="9.5" ry="5.83" fill="#F9D8E0"/></g>
+    <g id="eyes"><g id="eye-left"><ellipse cx="82.9" cy="113.3" rx="7.12" ry="7.95" fill="#1A1A1A"/><ellipse cx="85.27" cy="110.65" rx="2.09" ry="2.33" fill="#FFFFFF"/></g><g id="eye-right"><ellipse cx="117.1" cy="113.3" rx="7.12" ry="7.95" fill="#1A1A1A"/><ellipse cx="119.47" cy="110.65" rx="2.09" ry="2.33" fill="#FFFFFF"/></g></g>
+    <g id="mouth"><ellipse cx="100" cy="132.38" rx="3.99" ry="5.51" fill="#1A1A1A"/></g>
+  </g>
+  <g id="extras">
+    <g id="shock-lines"><path d="M 100 30 L 100 17" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round"/><path d="M 70 38 L 62 27" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round"/><path d="M 130 38 L 138 27" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round"/></g>
+  </g>
+</svg>

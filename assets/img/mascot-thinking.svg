@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Mochi, thinking</title>
+  <g id="shadow"><ellipse cx="100" cy="165" rx="62" ry="6" fill="#EEE6DC"/></g>
+  <g id="mochi">
+    <path id="body" d="M 40.33 166.27 C 28.39 167.53 23.37 158 22.9 143.97 C 20.45 91.94 48.3 50.81 88.08 46.62 C 127.86 42.44 163.66 76.89 172.08 128.29 C 174.54 142.11 171.61 152.47 159.67 153.73 C 120.1 159.9 80.32 164.08 40.33 166.27 Z" fill="#F2B8C6"/>
+    <g id="cheeks"><ellipse id="cheek-left" cx="63.26" cy="135.71" rx="10" ry="5.5" transform="rotate(-6 63.26 135.71)" fill="#F9D8E0"/><ellipse id="cheek-right" cx="132.88" cy="128.39" rx="10" ry="5.5" transform="rotate(-6 132.88 128.39)" fill="#F9D8E0"/></g>
+    <g id="eyes"><circle id="eye-left" cx="82.47" cy="117.6" r="5.5" fill="#1A1A1A"/><circle id="eye-right" cx="117.28" cy="113.94" r="5.5" fill="#1A1A1A"/></g>
+    <g id="mouth"><path d="M 93.1 132.57 L 102.83 129.54" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round"/></g>
+  </g>
+  <g id="extras">
+    <g id="thought-bubbles"><circle cx="152" cy="54" r="3.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/><circle cx="164" cy="40" r="5.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/><circle cx="180" cy="22" r="9" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/></g>
+  </g>
+</svg>

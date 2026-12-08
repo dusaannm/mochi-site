@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Mochi, neutral</title>
+  <g id="shadow"><ellipse cx="100" cy="165" rx="62" ry="6" fill="#EEE6DC"/></g>
+  <g id="mochi">
+    <path id="body" d="M 40 160 C 28 160 24 150 25 136 C 28 84 60 46 100 46 C 140 46 172 84 175 136 C 176 150 172 160 160 160 C 120 162 80 162 40 160 Z" fill="#F2B8C6"/>
+    <g id="cheeks"><ellipse id="cheek-left" cx="65" cy="132" rx="10" ry="5.5" fill="#F9D8E0"/><ellipse id="cheek-right" cx="135" cy="132" rx="10" ry="5.5" fill="#F9D8E0"/></g>
+    <g id="eyes"><circle id="eye-left" cx="82" cy="120" r="6" fill="#1A1A1A"/><circle id="eye-right" cx="118" cy="120" r="6" fill="#1A1A1A"/></g>
+  </g>
+</svg>

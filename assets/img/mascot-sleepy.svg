@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Mochi, sleepy</title>
+  <g id="shadow"><ellipse cx="100" cy="165" rx="66" ry="6" fill="#EEE6DC"/></g>
+  <g id="mochi">
+    <path id="body" d="M 36.4 160.1 C 23.68 160.1 19.44 151.1 20.5 138.5 C 23.68 91.7 57.6 57.5 100 57.5 C 142.4 57.5 176.32 91.7 179.5 138.5 C 180.56 151.1 176.32 160.1 163.6 160.1 C 121.2 161.9 78.8 161.9 36.4 160.1 Z" fill="#F2B8C6"/>
+    <g id="cheeks"><ellipse id="cheek-left" cx="62.9" cy="135.8" rx="10.6" ry="4.95" fill="#F9D8E0"/><ellipse id="cheek-right" cx="137.1" cy="135.8" rx="10.6" ry="4.95" fill="#F9D8E0"/></g>
+    <g id="eyes"><path id="eye-left" d="M 73.5 124.1 Q 80.92 130.4 88.34 124.1" fill="none" stroke="#1A1A1A" stroke-width="4.4" stroke-linecap="round"/><path id="eye-right" d="M 111.66 124.1 Q 119.08 130.4 126.5 124.1" fill="none" stroke="#1A1A1A" stroke-width="4.4" stroke-linecap="round"/></g>
+    <g id="mouth"><ellipse cx="100" cy="136.7" rx="2.97" ry="3.06" fill="#1A1A1A"/></g>
+  </g>
+  <g id="extras">
+    <g id="zzz"><path d="M 146 62 L 158 62 L 146 76 L 158 76" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 166 36 L 175 36 L 166 46 L 175 46" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Mochi app icon: smiling mochi</title>
+  <rect id="background" width="1024" height="1024" fill="#FFFFFF"/>
+  <g id="shadow"><ellipse cx="512" cy="789.91" rx="296.76" ry="30.62" fill="#EFE6DA"/></g>
+  <g id="mochi">
+    <path id="body" d="M 229.38 766.36 C 172.85 766.36 154.01 719.26 158.72 653.31 C 172.85 408.37 323.58 229.38 512 229.38 C 700.42 229.38 851.15 408.37 865.28 653.31 C 869.99 719.26 851.15 766.36 794.62 766.36 C 606.21 775.78 417.79 775.78 229.38 766.36 Z" fill="#F2B8C6"/>
+    <g id="cheeks"><ellipse id="cheek-left" cx="337.72" cy="639.18" rx="54.17" ry="30.62" fill="#F9D8E0"/><ellipse id="cheek-right" cx="686.28" cy="639.18" rx="54.17" ry="30.62" fill="#F9D8E0"/></g>
+    <g id="eyes"><path id="eye-left" d="M 389.53 592.08 Q 427.21 535.55 464.9 592.08" fill="none" stroke="#1A1A1A" stroke-width="28.26" stroke-linecap="round"/><path id="eye-right" d="M 559.1 592.08 Q 596.79 535.55 634.47 592.08" fill="none" stroke="#1A1A1A" stroke-width="28.26" stroke-linecap="round"/></g>
+    <g id="mouth"><path d="M 479.03 629.76 Q 512 667.44 544.97 629.76" fill="none" stroke="#1A1A1A" stroke-width="21.2" stroke-linecap="round"/></g>
+  </g>
+</svg>
