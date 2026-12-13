@@ -1,4 +1,4 @@
-/* Mochi landing page (index.html). The legal and support pages use style.css. */
+/* Mochi landing page. The support, legal and press pages use style.css; site.css is shared by all. */
 
 @font-face {
   font-family: "M PLUS Rounded 1c";
@@ -48,12 +48,8 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
   background: var(--ink); color: #FFF; padding: 10px 16px; border-radius: 999px; text-decoration: none;
 }
 .skip:focus { top: 12px; }
-.visually-hidden {
-  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
-  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
-}
 
-/* Header: the wordmark and one small link on phones, a few anchors on wider screens. */
+/* Header: the wordmark, one small link and the language menu on phones, a few anchors on wider screens. */
 .site-header {
   position: sticky; top: 0; z-index: 5;
   background: rgba(250, 246, 240, 0.92);
@@ -61,13 +57,21 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
   backdrop-filter: saturate(1.4) blur(12px);
   border-bottom: 1px solid transparent;
 }
-.header-row { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.brand { display: inline-flex; padding: 8px 0; }
-.brand img { height: 28px; width: auto; }
+.header-row { display: flex; align-items: center; gap: 16px; height: 64px; }
+.brand { display: inline-flex; flex: none; margin-right: auto; padding: 8px 0; }
+.brand img { height: 28px; width: auto; max-width: none; }
 .site-header nav { display: flex; gap: 24px; }
-.site-header nav a { color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 500; padding: 12px 0; }
+.site-header nav a { color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 500; padding: 12px 0; white-space: nowrap; }
 .site-header nav a:hover { color: var(--ink); }
 .wide-only { display: none; }
+@media (max-width: 429px) {
+  .header-row { gap: 12px; }
+  .brand img { height: 24px; }
+}
+@media (max-width: 359px) {
+  .site-header nav { display: none; } /* the footer links to the press kit */
+  .stats-row li { white-space: normal !important; }
+}
 
 /* Type */
 h1, h2, h3 { font-family: var(--rounded); color: var(--ink); margin: 0; }
@@ -89,13 +93,7 @@ p { margin: 0 0 14px; }
 .hero-grid { display: grid; gap: 40px; }
 .hero-mascot { width: 88px; height: 88px; margin: 0 0 12px -6px; }
 .lead { font-size: 19px; color: var(--text); margin: 18px 0 24px; max-width: 34em; }
-.soon {
-  display: inline-flex; align-items: center; gap: 10px;
-  background: var(--card); border: 1.5px solid var(--ink); border-radius: 999px;
-  padding: 12px 22px; font-weight: 600; font-size: 16px; color: var(--ink); margin: 0;
-}
-.soon-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--petal); }
-.hero-note { font-size: 14px; color: var(--muted); margin-top: 12px; }
+.hero-note { font-size: 14px; color: var(--muted); margin-top: 4px; }
 
 .hero-phones { position: relative; display: flex; justify-content: center; padding: 8px 0 0; }
 .hero-phones .phone-front { width: min(68vw, 280px); position: relative; z-index: 1; }
@@ -237,6 +235,13 @@ p { margin: 0 0 14px; }
 .faq li { margin-bottom: 8px; }
 .faq strong { color: var(--ink); }
 
+/* Get the app */
+.get { text-align: center; }
+.get img { margin: 0 auto 12px; }
+.get h2 { margin-bottom: 12px; }
+.get p { color: var(--muted); }
+.get .store-badge { margin: 13px; }
+
 /* Footer: every page link lives here. */
 .site-footer { border-top: 1px solid var(--line); padding: 32px 0 48px; }
 .footer-row { display: grid; gap: 16px; }
@@ -266,6 +271,7 @@ p { margin: 0 0 14px; }
   .trust img { width: 120px; height: 120px; }
   .footer-row { grid-template-columns: auto 1fr; align-items: center; }
   .site-footer nav { justify-content: flex-end; }
+  .site-footer .credit { grid-column: 1 / -1; }
 }
 
 /* Wide: both hero phones side by side, staggered, never covering each other's screen. */

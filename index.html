@@ -4,28 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochi: Japan Travel Phrases · Speak Japanese like a local</title>
-<meta name="description" content="Going to Japan? Mochi plans the everyday Japanese phrases you'll actually use around your trip date, with a natural voice, speaking practice and 10 minutes a day. iPhone app, coming soon.">
+<meta name="description" content="Going to Japan? Mochi plans the everyday Japanese phrases you'll actually use around your trip date, with a natural voice, speaking practice and 10 minutes a day. Now on the App Store for iPhone, free to start.">
 <link rel="canonical" href="https://mochijapan.app/">
+<link rel="alternate" hreflang="en" href="https://mochijapan.app/">
+<link rel="alternate" hreflang="de" href="https://mochijapan.app/de/">
+<link rel="alternate" hreflang="es" href="https://mochijapan.app/es/">
+<link rel="alternate" hreflang="fr" href="https://mochijapan.app/fr/">
+<link rel="alternate" hreflang="it" href="https://mochijapan.app/it/">
+<link rel="alternate" hreflang="x-default" href="https://mochijapan.app/">
+<meta name="apple-itunes-app" content="app-id=6843756155">
 <meta name="theme-color" content="#FAF6F0">
 <meta name="color-scheme" content="light">
 
-<!-- Launch day: the Smart App Banner (replace the id with the App Store id, then uncomment).
-<meta name="apple-itunes-app" content="app-id=0000000000">
--->
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mochi">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
 <meta property="og:url" content="https://mochijapan.app/">
 <meta property="og:title" content="Mochi: Speak Japanese like a local">
 <meta property="og:description" content="The everyday Japanese phrases you'll actually use, planned around your trip date. 10 minutes a day.">
-<meta property="og:image" content="https://mochijapan.app/assets/og.png">
+<meta property="og:image" content="https://mochijapan.app/assets/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mochi, the pink mochi mascot, next to the app's Journey screen: 47 days to Japan.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mochi: Speak Japanese like a local">
 <meta name="twitter:description" content="The everyday Japanese phrases you'll actually use, planned around your trip date. 10 minutes a day.">
-<meta name="twitter:image" content="https://mochijapan.app/assets/og.png">
+<meta name="twitter:image" content="https://mochijapan.app/assets/og.png?v=2">
 <meta name="twitter:image:alt" content="Mochi, the pink mochi mascot, next to the app's Journey screen: 47 days to Japan.">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -33,6 +41,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/mplus-rounded-1c-extrabold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,9 +56,9 @@
       <a class="wide-only" href="#faq">FAQ</a>
       <a href="#press">For creators</a>
     </nav>
+    <details class="lang" data-page-lang="en"><summary><span class="visually-hidden">Language: </span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5.4 5.2 5.4 12.8 0 18M12 3c-5.4 5.2-5.4 12.8 0 18"/></g></svg><span>EN</span><span class="visually-hidden">, English</span></summary><ul class="lang-menu"><li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li></ul></details>
   </div>
 </header>
-
 <main id="main">
 
   <!-- Hero -->
@@ -58,13 +68,7 @@
         <img class="hero-mascot" src="assets/img/mascot-happy.svg" alt="" width="88" height="88">
         <h1>Speak Japanese like a local</h1>
         <p class="lead">Mochi is an iPhone app for people going to Japan. Tell it when you're leaving, and it plans the everyday phrases you'll actually use (ordering food, catching trains, small talk) with short daily practice until your trip.</p>
-        <p class="soon"><span class="soon-dot" aria-hidden="true"></span>Coming soon on the App Store</p>
-        <!-- Launch day: replace the label above with Apple's official badge (download it from
-             https://developer.apple.com/app-store/marketing/guidelines/ and keep its artwork unchanged):
-        <a class="store-badge" href="https://apps.apple.com/app/id0000000000">
-          <img src="assets/img/download-on-the-app-store.svg" alt="Download on the App Store" width="156" height="52">
-        </a>
-        -->
+        <p class="store"><a class="store-badge" href="https://apps.apple.com/app/id6843756155"><img src="assets/badges/app-store-en.svg" alt="Download on the App Store" width="155.56" height="52"></a></p>
         <p class="hero-note">For iPhone · Free to start</p>
       </div>
       <div class="hero-phones">
@@ -232,9 +236,10 @@
       <p class="eyebrow">For creators &amp; press</p>
       <h2 id="press-title">Making content about Japan or travel? Let's work together.</h2>
       <p>YouTube, TikTok, blogs, newsletters or articles: I'd love to hear what you're planning. The press kit has the app icon, wordmark, mascot, screenshots and descriptions, free to use when you write about Mochi.</p>
+      <p><a href="press/">See what's in the press kit</a></p>
       <div class="actions">
         <a class="button" href="mailto:dusan@mochijapan.app?subject=Mochi%20collaboration">Email dusan@mochijapan.app</a>
-        <a class="button button-secondary" href="press/mochi-press-kit.zip" download>Download press kit <span class="size">(ZIP, 7.7 MB)</span></a>
+        <a class="button button-secondary" href="press/mochi-press-kit.zip" download>Download press kit <span class="size">(ZIP, 7.8 MB)</span></a>
       </div>
     </div>
   </section>
@@ -265,6 +270,16 @@
     </div>
   </section>
 
+  <!-- Get the app -->
+  <section id="get" class="section get" aria-labelledby="get-title">
+    <div class="wrap">
+      <img src="assets/img/mascot-celebrating.svg" alt="" width="96" height="96" loading="lazy">
+      <h2 id="get-title">Off to Japan?</h2>
+      <p>Set your trip date and learn your first phrases today.</p>
+      <p class="store"><a class="store-badge" href="https://apps.apple.com/app/id6843756155"><img src="assets/badges/app-store-en.svg" alt="Download on the App Store" width="155.56" height="52"></a></p>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -274,8 +289,10 @@
       <a href="support/">Support</a>
       <a href="privacy/">Privacy Policy</a>
       <a href="terms/">Terms of Use</a>
+      <a href="press/">Press kit</a>
       <a href="mailto:support@mochijapan.app">support@mochijapan.app</a>
     </nav>
+    <p class="credit">Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
 <script>

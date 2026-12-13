@@ -1,0 +1,273 @@
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="./"><img src="{{root}}assets/img/mochi-lockup.svg" alt="Mochi" width="132" height="28"></a>
+    <nav aria-label="{{nav_main}}">
+      <a class="wide-only" href="#how">{{nav_how}}</a>
+      <a class="wide-only" href="#features">{{nav_features}}</a>
+      <a class="wide-only" href="#faq">FAQ</a>
+      <a href="#press">{{nav_press}}</a>
+    </nav>
+    {{switcher}}
+  </div>
+</header>
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <img class="hero-mascot" src="{{root}}assets/img/mascot-happy.svg" alt="" width="88" height="88">
+        <h1>{{hero_title}}</h1>
+        <p class="lead">{{hero_lead}}</p>
+        {{badge}}
+        <p class="hero-note">{{hero_note}}</p>
+      </div>
+      <div class="hero-phones">
+        <figure class="phone phone-back">
+          <img src="{{root}}assets/shots/mochi-asks.jpg" alt="{{shot_asks_alt}}" width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <figure class="phone phone-front">
+          <img src="{{root}}assets/shots/journey.jpg" alt="{{shot_journey_alt}}" width="600" height="1303" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="{{stats_label}}">
+    <ul class="wrap stats-row">
+      <li>{{stat_phrases}}</li>
+      <li>{{stat_voice}}</li>
+      <li>{{stat_time}}</li>
+      <li>{{stat_offline}}</li>
+    </ul>
+  </section>
+
+  <!-- Hear it: plays the app's own recordings, only when tapped -->
+  <section id="hear" class="section hear" aria-labelledby="hear-title">
+    <div class="wrap">
+      <p class="eyebrow">{{hear_eyebrow}}</p>
+      <h2 id="hear-title">{{hear_title}}</h2>
+      <ul class="chips">
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="{{root}}assets/audio/sumimasen.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">{{play}}</span>
+            <span class="chip-ja" lang="ja">すみません。</span>
+            <span class="chip-romaji">Sumimasen.</span>
+            <span class="chip-en">{{chip_sumimasen}}</span>
+          </button>
+        </li>
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="{{root}}assets/audio/arigato-gozaimasu.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">{{play}}</span>
+            <span class="chip-ja" lang="ja">ありがとうございます。</span>
+            <span class="chip-romaji">Arigatō gozaimasu.</span>
+            <span class="chip-en">{{chip_arigato}}</span>
+          </button>
+        </li>
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="{{root}}assets/audio/futari-desu.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">{{play}}</span>
+            <span class="chip-ja" lang="ja">二人です。</span>
+            <span class="chip-romaji">Futari desu.</span>
+            <span class="chip-en">{{chip_futari}}</span>
+          </button>
+        </li>
+        <li>
+          <button class="chip" type="button" aria-pressed="false" data-audio="{{root}}assets/audio/ikura-desu-ka.m4a">
+            <span class="chip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span class="visually-hidden">{{play}}</span>
+            <span class="chip-ja" lang="ja">いくらですか？</span>
+            <span class="chip-romaji">Ikura desu ka?</span>
+            <span class="chip-en">{{chip_ikura}}</span>
+          </button>
+        </li>
+      </ul>
+      <p class="hear-note">{{hear_note}}</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">{{nav_how}}</p>
+      <h2 id="how-title">{{how_title}}</h2>
+      <ol class="steps">
+        <li>
+          <img src="{{root}}assets/img/mascot-ready.svg" alt="" width="72" height="72" loading="lazy">
+          <span class="step-number" aria-hidden="true">1</span>
+          <h3>{{step1_title}}</h3>
+          <p>{{step1_text}}</p>
+        </li>
+        <li>
+          <img src="{{root}}assets/img/mascot-thinking.svg" alt="" width="72" height="72" loading="lazy">
+          <span class="step-number" aria-hidden="true">2</span>
+          <h3>{{step2_title}}</h3>
+          <p>{{step2_text}}</p>
+        </li>
+        <li>
+          <img src="{{root}}assets/img/mascot-celebrating.svg" alt="" width="72" height="72" loading="lazy">
+          <span class="step-number" aria-hidden="true">3</span>
+          <h3>{{step3_title}}</h3>
+          <p>{{step3_text}}</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section features" aria-labelledby="features-title">
+    <div class="wrap">
+      <p class="eyebrow">{{nav_features}}</p>
+      <h2 id="features-title">{{features_title}}</h2>
+
+      <article class="feature">
+        <figure class="screen-card">
+          <img src="{{root}}assets/shots/voice-card.jpg" alt="{{voice_alt}}" width="900" height="682" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>{{voice_title}}</h3>
+          <p>{{voice_text}}</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="phone">
+          <img src="{{root}}assets/shots/speaking.jpg" alt="{{speak_alt}}" width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>{{speak_title}}</h3>
+          <p class="quote">{{speak_quote}}</p>
+          <p>{{speak_text}}</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="phone">
+          <img src="{{root}}assets/shots/mochi-asks.jpg" alt="{{asks_alt}}" width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>{{asks_title}}</h3>
+          <p>{{asks_text}}</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="phone">
+          <img src="{{root}}assets/shots/game.jpg" alt="{{game_alt}}" width="600" height="1303" loading="lazy" decoding="async">
+        </figure>
+        <div class="feature-text">
+          <h3>{{game_title}}</h3>
+          <p>{{game_text}}</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="section" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="trust">
+        <img src="{{root}}assets/img/mascot-sleepy.svg" alt="" width="96" height="96" loading="lazy">
+        <div>
+          <h2 id="trust-title" class="trust-title">{{trust_title}}</h2>
+          <p>{{trust_text}}</p>
+          <p><a href="privacy/">{{trust_link}}</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creators & press -->
+  <section id="press" class="section" aria-labelledby="press-title">
+    <div class="wrap press">
+      <p class="eyebrow">{{press_eyebrow}}</p>
+      <h2 id="press-title">{{press_title}}</h2>
+      <p>{{press_text}}</p>
+      <p><a href="press/">{{press_link}}</a></p>
+      <div class="actions">
+        <a class="button" href="mailto:dusan@mochijapan.app?subject={{press_subject}}">{{press_email}}</a>
+        <a class="button button-secondary" href="{{root}}press/mochi-press-kit.zip" download>{{press_download}} <span class="size">{{press_size}}</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">{{faq_title}}</h2>
+      <details>
+        <summary>{{faq1_q}}</summary>
+        <p>{{faq1_a}}</p>
+        <ul>
+          <li>{{faq1_pass}}</li>
+          <li>{{faq1_sub}}</li>
+          <li>{{faq1_life}}</li>
+        </ul>
+        <p>{{faq1_end}}</p>
+      </details>
+      <details>
+        <summary>{{faq2_q}}</summary>
+        <p>{{faq2_a}}</p>
+      </details>
+      <details>
+        <summary>{{faq3_q}}</summary>
+        <p>{{faq3_a}}</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Get the app -->
+  <section id="get" class="section get" aria-labelledby="get-title">
+    <div class="wrap">
+      <img src="{{root}}assets/img/mascot-celebrating.svg" alt="" width="96" height="96" loading="lazy">
+      <h2 id="get-title">{{get_title}}</h2>
+      <p>{{get_text}}</p>
+      {{badge}}
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <img src="{{root}}assets/img/mochi-lockup.svg" alt="Mochi" width="104" height="22" loading="lazy">
+    <nav aria-label="{{nav_footer}}">
+      <a href="support/">{{footer_support}}</a>
+      <a href="privacy/">{{footer_privacy}}</a>
+      <a href="terms/">{{footer_terms}}</a>
+      <a href="press/">{{footer_press}}</a>
+      <a href="mailto:support@mochijapan.app">support@mochijapan.app</a>
+    </nav>
+    <p class="credit">{{apple_credit}}</p>
+  </div>
+</footer>
+<script>
+/* Hear it: one recording at a time, only on tap. No cookies, no tracking. */
+(function () {
+  var audio = null, playing = null;
+  function stop() {
+    if (audio) { audio.pause(); audio = null; }
+    if (playing) { playing.classList.remove("is-playing"); playing.setAttribute("aria-pressed", "false"); playing = null; }
+  }
+  document.querySelectorAll(".chip[data-audio]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var again = playing === button;
+      stop();
+      if (again) return;
+      audio = new Audio(button.getAttribute("data-audio"));
+      playing = button;
+      button.classList.add("is-playing");
+      button.setAttribute("aria-pressed", "true");
+      audio.addEventListener("ended", stop);
+      audio.play().catch(stop);
+    });
+  });
+})();
+</script>
