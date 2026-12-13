@@ -25,10 +25,10 @@ Mochi ist kein kompletter Sprachkurs. Es ist ein Sprachführer für genau deine 
 DEINE REISE, DEIN PLAN
 Sag Mochi, wann es losgeht und was dir wichtig ist (Essen, Unterwegssein, Shopping, Einheimische kennenlernen, dein Hotel, Sightseeing, Notfälle). Daraus entsteht dein persönlicher Plan: wie viele Sätze, wie viele am Tag und eine Reise aus kurzen täglichen Leveln, die am Tag deines Abflugs endet, mit Countdown und einer Serie, die dich dranbleiben lässt. Noch keine Reise geplant? Wähle eine Reise über 30, 60 oder 90 Tage.
 
-ECHTE SÄTZE, ECHTE STIMMEN
+ECHTE SÄTZE, MIT AUDIO
 Über 1.000 Sätze in 18 Paketen (Restaurants, Izakaya, Züge, Flughafen, Konbini, Hotels, Onsen, Shopping, Wegbeschreibungen, Smalltalk, Slang, Notfälle und mehr), jeder mit:
 • Japanisch, Kana und Romaji Wort für Wort, damit du ihn sagen kannst, ohne Kana zu lesen
-• einer natürlichen aufgenommenen Stimme, dazu einer langsamen Version
+• Audio in normalem Tempo, dazu einer langsamen Version
 • der Bedeutung, einer Aussprachehilfe auf Englisch, locker oder höflich, und wann Einheimische ihn benutzen
 
 ÜBEN, DAS DIR ANTWORTET
@@ -47,7 +47,7 @@ DEINE EIGENEN SÄTZE
 Sag oder tippe etwas auf Englisch, und Mochi übersetzt es auf deinem Gerät, mit Romaji und Ton. Ordne Sätze in Ordnern und kopiere sie in jeden Chat.
 
 PRIVAT VON ANFANG AN
-Kein Konto, keine Werbung, kein Tracking. Dein Fortschritt wird über deine eigene iCloud synchronisiert. Satzpakete, Aufnahmen und Spracherkennung funktionieren offline, also kommt Mochi mit nach Japan.
+Kein Konto, keine Werbung, kein Tracking. Dein Fortschritt wird über deine eigene iCloud synchronisiert. Satzpakete, Audio und Spracherkennung funktionieren offline, also kommt Mochi mit nach Japan.
 
 MOCHI PRO
 Das Kapitel Grundlagen und 10 eigene Sätze sind kostenlos. Mochi Pro schaltet alle Level, alle Pakete und unbegrenzt viele eigene Sätze frei:

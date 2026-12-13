@@ -9,7 +9,7 @@ use them to suggest Mochi sponsors or endorses something it doesn't.
 icon/          App icon: 1024 px PNG and SVG
 logo/          "mochi もち" lockup and the wordmark: SVG and transparent PNG
 mascot/        Mochi the mascot in seven moods: SVG and transparent 1024 px PNG
-screenshots/   App Store screenshots, PNG: 6.3-inch/ (1206 × 2622) and 6.9-inch/ (1320 × 2868)
+screenshots/   App Store screenshots in en/ de/ es/ fr/ it/, PNG, 6.9-inch (1320 × 2868)
 descriptions.txt   One-line, short and long descriptions (English)
 descriptions-de/-es/-fr/-it.txt   The same in German, Spanish, French and Italian
 

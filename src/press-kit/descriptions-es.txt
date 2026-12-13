@@ -25,10 +25,10 @@ Mochi no es un curso completo de idiomas. Es una libreta de frases pensada para 
 TU VIAJE, TU PLAN
 Dile a Mochi cuándo te vas y qué te importa (comida, moverte por la ciudad, compras, conocer gente local, tu hotel, turismo, emergencias). Crea un plan personal: cuántas frases, cuántas al día y un Viaje de niveles diarios cortos que termina el día de tu viaje, con cuenta atrás y una racha para que no pares. ¿Aún no tienes viaje? Elige uno de 30, 60 o 90 días.
 
-FRASES REALES, VOCES REALES
+FRASES REALES, CON AUDIO
 Más de 1000 frases en 18 paquetes (restaurantes, izakaya, trenes, el aeropuerto, konbini, hoteles, onsen, compras, direcciones, charla informal, jerga, emergencias y más), cada una con:
 • japonés, kana y romaji palabra por palabra, para que puedas decirla sin leer kana
-• una voz natural grabada, y también una versión lenta
+• audio a velocidad normal, y también una versión lenta
 • el significado, una ayuda de pronunciación en inglés, si es informal o cortés y cuándo la usa la gente local
 
 UNA PRÁCTICA QUE TE RESPONDE
@@ -47,7 +47,7 @@ TUS PROPIAS FRASES
 Di o escribe lo que quieras en inglés y Mochi lo traduce en tu dispositivo, con romaji y audio. Organiza las frases en carpetas y cópialas en cualquier chat.
 
 PRIVADA POR DISEÑO
-Sin cuenta, sin anuncios, sin rastreo. El progreso se sincroniza con tu propio iCloud. Los paquetes de frases, las grabaciones y el reconocimiento de voz funcionan sin conexión, así que Mochi te acompaña a Japón.
+Sin cuenta, sin anuncios, sin rastreo. El progreso se sincroniza con tu propio iCloud. Los paquetes de frases, el audio y el reconocimiento de voz funcionan sin conexión, así que Mochi te acompaña a Japón.
 
 MOCHI PRO
 El capítulo Básico y 10 frases propias son gratis. Mochi Pro abre todos los niveles, todos los paquetes y frases propias ilimitadas:

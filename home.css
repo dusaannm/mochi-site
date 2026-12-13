@@ -70,7 +70,6 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px soli
 }
 @media (max-width: 359px) {
   .site-header nav { display: none; } /* the footer links to the press kit */
-  .stats-row li { white-space: normal !important; }
 }
 
 /* Type */
@@ -121,10 +120,9 @@ p { margin: 0 0 14px; }
   display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px;
   font-size: 15px; font-weight: 600; color: var(--ink);
 }
-.stats-row li { white-space: nowrap; }
+.stats-row li { position: relative; padding-left: 18px; line-height: 1.4; }
 .stats-row li::before {
-  content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sakura);
-  margin-right: 10px; vertical-align: 1px;
+  content: ""; position: absolute; left: 0; top: calc(0.7em - 4px); width: 8px; height: 8px; border-radius: 50%; background: var(--sakura);
 }
 .stats-row strong { font-family: var(--rounded); font-weight: 800; }
 

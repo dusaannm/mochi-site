@@ -25,10 +25,10 @@ Mochi isn't a full language course. It's a focused, trip-driven phrasebook with 
 YOUR TRIP, YOUR PLAN
 Tell Mochi when you're leaving and what matters to you (food, getting around, shopping, meeting locals, your hotel, sightseeing, emergencies). It builds a personal plan: how many phrases, how many a day, and a Journey of short daily levels that ends on your trip day, with a countdown and a streak to keep you going. No trip planned? Pick a 30, 60 or 90-day journey.
 
-REAL PHRASES, REAL VOICES
+REAL PHRASES, WITH AUDIO
 More than 1,000 phrases in 18 packs (restaurants, izakaya, trains, the airport, konbini, hotels, onsen, shopping, directions, small talk, slang, emergencies and more), each with:
 • Japanese, kana and romaji word by word, so you can say it without reading kana
-• a natural recorded voice, plus a slow version
+• audio at normal speed, plus a slow version
 • the meaning, an English-friendly pronunciation hint, casual or polite, and when locals use it
 
 PRACTICE THAT TALKS BACK
@@ -47,7 +47,7 @@ YOUR OWN PHRASES
 Say or type anything in English and Mochi translates it on your device, with romaji and audio. Organise phrases in folders and copy them into any chat.
 
 PRIVATE BY DESIGN
-No account, no ads, no tracking. Progress syncs through your own iCloud. Phrase packs, recordings and speech recognition work offline, so Mochi comes with you to Japan.
+No account, no ads, no tracking. Progress syncs through your own iCloud. Phrase packs, audio and speech recognition work offline, so Mochi comes with you to Japan.
 
 MOCHI PRO
 The Basics section and 10 of your own phrases are free. Mochi Pro unlocks every level, all packs and unlimited own phrases:

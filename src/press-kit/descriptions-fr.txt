@@ -25,10 +25,10 @@ Mochi n'est pas un cours de langue complet. C'est un carnet de phrases pensé po
 TON VOYAGE, TON PLAN
 Dis à Mochi quand tu pars et ce qui compte pour toi (la cuisine, les déplacements, le shopping, les rencontres, ton hôtel, les visites, les urgences). Elle construit un plan personnel : combien de phrases, combien par jour, et un Voyage fait de courts niveaux quotidiens qui se termine le jour du départ, avec un compte à rebours et une série pour garder le rythme. Pas de voyage prévu ? Choisis un parcours de 30, 60 ou 90 jours.
 
-DE VRAIES PHRASES, DE VRAIES VOIX
+DE VRAIES PHRASES, AVEC AUDIO
 Plus de 1 000 phrases dans 18 packs (restaurants, izakaya, trains, aéroport, konbini, hôtels, onsen, shopping, directions, petites conversations, argot, urgences et plus), chacune avec :
 • le japonais, les kana et le romaji mot par mot, pour la dire sans lire les kana
-• une voix naturelle enregistrée, et une version lente
+• l'audio à vitesse normale, et une version lente
 • le sens, une aide à la prononciation en anglais, familier ou poli, et quand les habitants l'utilisent
 
 UN ENTRAÎNEMENT QUI TE RÉPOND
@@ -47,7 +47,7 @@ TES PROPRES PHRASES
 Dis ou tape ce que tu veux en anglais et Mochi le traduit sur ton appareil, avec le romaji et l'audio. Range tes phrases dans des dossiers et copie-les dans n'importe quelle conversation.
 
 PRIVÉE PAR CONCEPTION
-Pas de compte, pas de pub, pas de suivi. Ta progression se synchronise via ton propre iCloud. Les packs de phrases, les enregistrements et la reconnaissance vocale marchent hors ligne : Mochi t'accompagne au Japon.
+Pas de compte, pas de pub, pas de suivi. Ta progression se synchronise via ton propre iCloud. Les packs de phrases, l'audio et la reconnaissance vocale marchent hors ligne : Mochi t'accompagne au Japon.
 
 MOCHI PRO
 Le chapitre Bases et 10 phrases perso sont gratuits. Mochi Pro débloque tous les niveaux, tous les packs et un nombre illimité de phrases perso :
